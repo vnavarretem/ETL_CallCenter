@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "ETL_CallCenter", "ETL_CallCenter\ETL_CallCenter.dtproj", "{C3723023-74A2-6BCF-56C6-C03B1B9FF137}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C3723023-74A2-6BCF-56C6-C03B1B9FF137}.Development|Default.ActiveCfg = Development
+		{C3723023-74A2-6BCF-56C6-C03B1B9FF137}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9CFBAA41-6E2A-4CB2-9D61-AB04F1A2D898}
+	EndGlobalSection
+EndGlobal

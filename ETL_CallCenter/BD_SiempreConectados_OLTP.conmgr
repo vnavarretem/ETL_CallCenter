@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="ViiTooCoo_SQLEXPRESS.BD_SiempreConectados_OLTP"
+  DTS:DTSID="{3616327F-2BA0-4A36-955D-BC6C0F2DCAE9}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=ViiTooCoo\SQLEXPRESS;Initial Catalog=BD_SiempreConectados_OLTP;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-ETL_CallCenter-{3616327F-2BA0-4A36-955D-BC6C0F2DCAE9}ViiTooCoo\SQLEXPRESS.BD_SiempreConectados_OLTP;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

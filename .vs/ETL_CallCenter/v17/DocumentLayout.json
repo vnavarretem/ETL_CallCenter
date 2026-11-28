@@ -1,0 +1,196 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Call_Center.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|solutionrelative:ETL_CallCenter\\Pkg_Dim_Call_Center.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Fact_Atencion.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|solutionrelative:ETL_CallCenter\\Pkg_Fact_Atencion.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Servicio.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|solutionrelative:ETL_CallCenter\\Pkg_Dim_Servicio.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Estado_Resolucion.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|solutionrelative:ETL_CallCenter\\Pkg_Dim_Estado_Resolucion.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Area_Servicio.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|solutionrelative:ETL_CallCenter\\Pkg_Dim_Area_Servicio.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Canal.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|solutionrelative:ETL_CallCenter\\Pkg_Dim_Canal.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Cliente.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|solutionrelative:ETL_CallCenter\\Pkg_Dim_Cliente.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Tiempo.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|solutionrelative:ETL_CallCenter\\Pkg_Dim_Tiempo.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Agente.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|solutionrelative:ETL_CallCenter\\Pkg_Dim_Agente.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Idioma.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|solutionrelative:ETL_CallCenter\\Pkg_Dim_Idioma.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Master_MallaCarga.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{C3723023-74A2-6BCF-56C6-C03B1B9FF137}|ETL_CallCenter\\ETL_CallCenter.dtproj|solutionrelative:ETL_CallCenter\\Pkg_Master_MallaCarga.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Pkg_Dim_Call_Center.dtsx [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Call_Center.dtsx",
+              "RelativeDocumentMoniker": "ETL_CallCenter\\Pkg_Dim_Call_Center.dtsx",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Call_Center.dtsx [Dise\u00F1o]",
+              "RelativeToolTip": "ETL_CallCenter\\Pkg_Dim_Call_Center.dtsx [Dise\u00F1o]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFkSURBVDhPjVO/S8NAGH2RtvSPaPeSwUVchS6CexYRJCBYUJC6SEFBBIXiIigKEYRSCC4unQTXDsVipkpbUJHSRTQ2/oimNCTnkOTMXdrqg4Pv\u002B\u002B69ly933wkAoFaqBGPQezdx9/CYO9xZOWU2CPF0aqVKXMcZuY7Kl2R6bomsbZ8sMwYAJvjCKOxtraNW1xTe5N8Gm7sHAIBaXVPC9Vg4KZSaNC7KIs0/jQQW5yUAQPn8gnIwrAM7nYGdzjB5cnIGqwuzDC9AxCDebSPebUdyc8DQWPx1Cx\u002BWQzrG722EtZEOeJgDwOgDukUQSyT5bdagUGrSBU6sW4A7ZNwiHQSHGBa/fANvFuDafZ4eNQgOLSx\u002B/gK06xa6dgpZKY\u002BNswbBlELAz0FRFumXjT7Bq\u002BXFpu31XpRFdJ5M3N73sO9rqMGxehWEI5Ci4puWTqsx\u002BK\u002BNnzAeWSlPxWEDgWGNg//PDLSc8AOMxO8cPcnGpQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-11-28T03:17:18.801Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pkg_Dim_Estado_Resolucion.dtsx [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Estado_Resolucion.dtsx",
+              "RelativeDocumentMoniker": "ETL_CallCenter\\Pkg_Dim_Estado_Resolucion.dtsx",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Estado_Resolucion.dtsx [Dise\u00F1o]",
+              "RelativeToolTip": "ETL_CallCenter\\Pkg_Dim_Estado_Resolucion.dtsx [Dise\u00F1o]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFkSURBVDhPjVO/S8NAGH2RtvSPaPeSwUVchS6CexYRJCBYUJC6SEFBBIXiIigKEYRSCC4unQTXDsVipkpbUJHSRTQ2/oimNCTnkOTMXdrqg4Pv\u002B\u002B69ly933wkAoFaqBGPQezdx9/CYO9xZOWU2CPF0aqVKXMcZuY7Kl2R6bomsbZ8sMwYAJvjCKOxtraNW1xTe5N8Gm7sHAIBaXVPC9Vg4KZSaNC7KIs0/jQQW5yUAQPn8gnIwrAM7nYGdzjB5cnIGqwuzDC9AxCDebSPebUdyc8DQWPx1Cx\u002BWQzrG722EtZEOeJgDwOgDukUQSyT5bdagUGrSBU6sW4A7ZNwiHQSHGBa/fANvFuDafZ4eNQgOLSx\u002B/gK06xa6dgpZKY\u002BNswbBlELAz0FRFumXjT7Bq\u002BXFpu31XpRFdJ5M3N73sO9rqMGxehWEI5Ci4puWTqsx\u002BK\u002BNnzAeWSlPxWEDgWGNg//PDLSc8AOMxO8cPcnGpQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-11-28T03:17:18.155Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Pkg_Dim_Area_Servicio.dtsx [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Area_Servicio.dtsx",
+              "RelativeDocumentMoniker": "ETL_CallCenter\\Pkg_Dim_Area_Servicio.dtsx",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Area_Servicio.dtsx [Dise\u00F1o]",
+              "RelativeToolTip": "ETL_CallCenter\\Pkg_Dim_Area_Servicio.dtsx [Dise\u00F1o]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFkSURBVDhPjVO/S8NAGH2RtvSPaPeSwUVchS6CexYRJCBYUJC6SEFBBIXiIigKEYRSCC4unQTXDsVipkpbUJHSRTQ2/oimNCTnkOTMXdrqg4Pv\u002B\u002B69ly933wkAoFaqBGPQezdx9/CYO9xZOWU2CPF0aqVKXMcZuY7Kl2R6bomsbZ8sMwYAJvjCKOxtraNW1xTe5N8Gm7sHAIBaXVPC9Vg4KZSaNC7KIs0/jQQW5yUAQPn8gnIwrAM7nYGdzjB5cnIGqwuzDC9AxCDebSPebUdyc8DQWPx1Cx\u002BWQzrG722EtZEOeJgDwOgDukUQSyT5bdagUGrSBU6sW4A7ZNwiHQSHGBa/fANvFuDafZ4eNQgOLSx\u002B/gK06xa6dgpZKY\u002BNswbBlELAz0FRFumXjT7Bq\u002BXFpu31XpRFdJ5M3N73sO9rqMGxehWEI5Ci4puWTqsx\u002BK\u002BNnzAeWSlPxWEDgWGNg//PDLSc8AOMxO8cPcnGpQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-11-28T03:17:17.843Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Pkg_Dim_Canal.dtsx [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Canal.dtsx",
+              "RelativeDocumentMoniker": "ETL_CallCenter\\Pkg_Dim_Canal.dtsx",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Canal.dtsx [Dise\u00F1o]",
+              "RelativeToolTip": "ETL_CallCenter\\Pkg_Dim_Canal.dtsx [Dise\u00F1o]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFkSURBVDhPjVO/S8NAGH2RtvSPaPeSwUVchS6CexYRJCBYUJC6SEFBBIXiIigKEYRSCC4unQTXDsVipkpbUJHSRTQ2/oimNCTnkOTMXdrqg4Pv\u002B\u002B69ly933wkAoFaqBGPQezdx9/CYO9xZOWU2CPF0aqVKXMcZuY7Kl2R6bomsbZ8sMwYAJvjCKOxtraNW1xTe5N8Gm7sHAIBaXVPC9Vg4KZSaNC7KIs0/jQQW5yUAQPn8gnIwrAM7nYGdzjB5cnIGqwuzDC9AxCDebSPebUdyc8DQWPx1Cx\u002BWQzrG722EtZEOeJgDwOgDukUQSyT5bdagUGrSBU6sW4A7ZNwiHQSHGBa/fANvFuDafZ4eNQgOLSx\u002B/gK06xa6dgpZKY\u002BNswbBlELAz0FRFumXjT7Bq\u002BXFpu31XpRFdJ5M3N73sO9rqMGxehWEI5Ci4puWTqsx\u002BK\u002BNnzAeWSlPxWEDgWGNg//PDLSc8AOMxO8cPcnGpQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-11-28T03:17:17.558Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Pkg_Fact_Atencion.dtsx [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Fact_Atencion.dtsx",
+              "RelativeDocumentMoniker": "ETL_CallCenter\\Pkg_Fact_Atencion.dtsx",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Fact_Atencion.dtsx [Dise\u00F1o]",
+              "RelativeToolTip": "ETL_CallCenter\\Pkg_Fact_Atencion.dtsx [Dise\u00F1o]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFkSURBVDhPjVO/S8NAGH2RtvSPaPeSwUVchS6CexYRJCBYUJC6SEFBBIXiIigKEYRSCC4unQTXDsVipkpbUJHSRTQ2/oimNCTnkOTMXdrqg4Pv\u002B\u002B69ly933wkAoFaqBGPQezdx9/CYO9xZOWU2CPF0aqVKXMcZuY7Kl2R6bomsbZ8sMwYAJvjCKOxtraNW1xTe5N8Gm7sHAIBaXVPC9Vg4KZSaNC7KIs0/jQQW5yUAQPn8gnIwrAM7nYGdzjB5cnIGqwuzDC9AxCDebSPebUdyc8DQWPx1Cx\u002BWQzrG722EtZEOeJgDwOgDukUQSyT5bdagUGrSBU6sW4A7ZNwiHQSHGBa/fANvFuDafZ4eNQgOLSx\u002B/gK06xa6dgpZKY\u002BNswbBlELAz0FRFumXjT7Bq\u002BXFpu31XpRFdJ5M3N73sO9rqMGxehWEI5Ci4puWTqsx\u002BK\u002BNnzAeWSlPxWEDgWGNg//PDLSc8AOMxO8cPcnGpQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-11-28T02:07:26.418Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pkg_Dim_Servicio.dtsx [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Servicio.dtsx",
+              "RelativeDocumentMoniker": "ETL_CallCenter\\Pkg_Dim_Servicio.dtsx",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Servicio.dtsx [Dise\u00F1o]",
+              "RelativeToolTip": "ETL_CallCenter\\Pkg_Dim_Servicio.dtsx [Dise\u00F1o]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFkSURBVDhPjVO/S8NAGH2RtvSPaPeSwUVchS6CexYRJCBYUJC6SEFBBIXiIigKEYRSCC4unQTXDsVipkpbUJHSRTQ2/oimNCTnkOTMXdrqg4Pv\u002B\u002B69ly933wkAoFaqBGPQezdx9/CYO9xZOWU2CPF0aqVKXMcZuY7Kl2R6bomsbZ8sMwYAJvjCKOxtraNW1xTe5N8Gm7sHAIBaXVPC9Vg4KZSaNC7KIs0/jQQW5yUAQPn8gnIwrAM7nYGdzjB5cnIGqwuzDC9AxCDebSPebUdyc8DQWPx1Cx\u002BWQzrG722EtZEOeJgDwOgDukUQSyT5bdagUGrSBU6sW4A7ZNwiHQSHGBa/fANvFuDafZ4eNQgOLSx\u002B/gK06xa6dgpZKY\u002BNswbBlELAz0FRFumXjT7Bq\u002BXFpu31XpRFdJ5M3N73sO9rqMGxehWEI5Ci4puWTqsx\u002BK\u002BNnzAeWSlPxWEDgWGNg//PDLSc8AOMxO8cPcnGpQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-11-28T03:17:18.482Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Pkg_Dim_Cliente.dtsx [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Cliente.dtsx",
+              "RelativeDocumentMoniker": "ETL_CallCenter\\Pkg_Dim_Cliente.dtsx",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Cliente.dtsx [Dise\u00F1o]",
+              "RelativeToolTip": "ETL_CallCenter\\Pkg_Dim_Cliente.dtsx [Dise\u00F1o]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFkSURBVDhPjVO/S8NAGH2RtvSPaPeSwUVchS6CexYRJCBYUJC6SEFBBIXiIigKEYRSCC4unQTXDsVipkpbUJHSRTQ2/oimNCTnkOTMXdrqg4Pv\u002B\u002B69ly933wkAoFaqBGPQezdx9/CYO9xZOWU2CPF0aqVKXMcZuY7Kl2R6bomsbZ8sMwYAJvjCKOxtraNW1xTe5N8Gm7sHAIBaXVPC9Vg4KZSaNC7KIs0/jQQW5yUAQPn8gnIwrAM7nYGdzjB5cnIGqwuzDC9AxCDebSPebUdyc8DQWPx1Cx\u002BWQzrG722EtZEOeJgDwOgDukUQSyT5bdagUGrSBU6sW4A7ZNwiHQSHGBa/fANvFuDafZ4eNQgOLSx\u002B/gK06xa6dgpZKY\u002BNswbBlELAz0FRFumXjT7Bq\u002BXFpu31XpRFdJ5M3N73sO9rqMGxehWEI5Ci4puWTqsx\u002BK\u002BNnzAeWSlPxWEDgWGNg//PDLSc8AOMxO8cPcnGpQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-11-28T03:17:17.2Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Pkg_Dim_Tiempo.dtsx [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Tiempo.dtsx",
+              "RelativeDocumentMoniker": "ETL_CallCenter\\Pkg_Dim_Tiempo.dtsx",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Tiempo.dtsx [Dise\u00F1o]",
+              "RelativeToolTip": "ETL_CallCenter\\Pkg_Dim_Tiempo.dtsx [Dise\u00F1o]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFkSURBVDhPjVO/S8NAGH2RtvSPaPeSwUVchS6CexYRJCBYUJC6SEFBBIXiIigKEYRSCC4unQTXDsVipkpbUJHSRTQ2/oimNCTnkOTMXdrqg4Pv\u002B\u002B69ly933wkAoFaqBGPQezdx9/CYO9xZOWU2CPF0aqVKXMcZuY7Kl2R6bomsbZ8sMwYAJvjCKOxtraNW1xTe5N8Gm7sHAIBaXVPC9Vg4KZSaNC7KIs0/jQQW5yUAQPn8gnIwrAM7nYGdzjB5cnIGqwuzDC9AxCDebSPebUdyc8DQWPx1Cx\u002BWQzrG722EtZEOeJgDwOgDukUQSyT5bdagUGrSBU6sW4A7ZNwiHQSHGBa/fANvFuDafZ4eNQgOLSx\u002B/gK06xa6dgpZKY\u002BNswbBlELAz0FRFumXjT7Bq\u002BXFpu31XpRFdJ5M3N73sO9rqMGxehWEI5Ci4puWTqsx\u002BK\u002BNnzAeWSlPxWEDgWGNg//PDLSc8AOMxO8cPcnGpQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-11-28T03:17:16.911Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Pkg_Dim_Agente.dtsx [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Agente.dtsx",
+              "RelativeDocumentMoniker": "ETL_CallCenter\\Pkg_Dim_Agente.dtsx",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Agente.dtsx [Dise\u00F1o]",
+              "RelativeToolTip": "ETL_CallCenter\\Pkg_Dim_Agente.dtsx [Dise\u00F1o]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFkSURBVDhPjVO/S8NAGH2RtvSPaPeSwUVchS6CexYRJCBYUJC6SEFBBIXiIigKEYRSCC4unQTXDsVipkpbUJHSRTQ2/oimNCTnkOTMXdrqg4Pv\u002B\u002B69ly933wkAoFaqBGPQezdx9/CYO9xZOWU2CPF0aqVKXMcZuY7Kl2R6bomsbZ8sMwYAJvjCKOxtraNW1xTe5N8Gm7sHAIBaXVPC9Vg4KZSaNC7KIs0/jQQW5yUAQPn8gnIwrAM7nYGdzjB5cnIGqwuzDC9AxCDebSPebUdyc8DQWPx1Cx\u002BWQzrG722EtZEOeJgDwOgDukUQSyT5bdagUGrSBU6sW4A7ZNwiHQSHGBa/fANvFuDafZ4eNQgOLSx\u002B/gK06xa6dgpZKY\u002BNswbBlELAz0FRFumXjT7Bq\u002BXFpu31XpRFdJ5M3N73sO9rqMGxehWEI5Ci4puWTqsx\u002BK\u002BNnzAeWSlPxWEDgWGNg//PDLSc8AOMxO8cPcnGpQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-11-28T03:17:16.582Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Pkg_Dim_Idioma.dtsx [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Idioma.dtsx",
+              "RelativeDocumentMoniker": "ETL_CallCenter\\Pkg_Dim_Idioma.dtsx",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Dim_Idioma.dtsx [Dise\u00F1o]",
+              "RelativeToolTip": "ETL_CallCenter\\Pkg_Dim_Idioma.dtsx [Dise\u00F1o]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFkSURBVDhPjVO/S8NAGH2RtvSPaPeSwUVchS6CexYRJCBYUJC6SEFBBIXiIigKEYRSCC4unQTXDsVipkpbUJHSRTQ2/oimNCTnkOTMXdrqg4Pv\u002B\u002B69ly933wkAoFaqBGPQezdx9/CYO9xZOWU2CPF0aqVKXMcZuY7Kl2R6bomsbZ8sMwYAJvjCKOxtraNW1xTe5N8Gm7sHAIBaXVPC9Vg4KZSaNC7KIs0/jQQW5yUAQPn8gnIwrAM7nYGdzjB5cnIGqwuzDC9AxCDebSPebUdyc8DQWPx1Cx\u002BWQzrG722EtZEOeJgDwOgDukUQSyT5bdagUGrSBU6sW4A7ZNwiHQSHGBa/fANvFuDafZ4eNQgOLSx\u002B/gK06xa6dgpZKY\u002BNswbBlELAz0FRFumXjT7Bq\u002BXFpu31XpRFdJ5M3N73sO9rqMGxehWEI5Ci4puWTqsx\u002BK\u002BNnzAeWSlPxWEDgWGNg//PDLSc8AOMxO8cPcnGpQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-11-28T03:17:16.136Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Pkg_Master_MallaCarga.dtsx [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Master_MallaCarga.dtsx",
+              "RelativeDocumentMoniker": "ETL_CallCenter\\Pkg_Master_MallaCarga.dtsx",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\ETL_CallCenter\\ETL_CallCenter\\Pkg_Master_MallaCarga.dtsx [Dise\u00F1o]",
+              "RelativeToolTip": "ETL_CallCenter\\Pkg_Master_MallaCarga.dtsx [Dise\u00F1o]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFkSURBVDhPjVO/S8NAGH2RtvSPaPeSwUVchS6CexYRJCBYUJC6SEFBBIXiIigKEYRSCC4unQTXDsVipkpbUJHSRTQ2/oimNCTnkOTMXdrqg4Pv\u002B\u002B69ly933wkAoFaqBGPQezdx9/CYO9xZOWU2CPF0aqVKXMcZuY7Kl2R6bomsbZ8sMwYAJvjCKOxtraNW1xTe5N8Gm7sHAIBaXVPC9Vg4KZSaNC7KIs0/jQQW5yUAQPn8gnIwrAM7nYGdzjB5cnIGqwuzDC9AxCDebSPebUdyc8DQWPx1Cx\u002BWQzrG722EtZEOeJgDwOgDukUQSyT5bdagUGrSBU6sW4A7ZNwiHQSHGBa/fANvFuDafZ4eNQgOLSx\u002B/gK06xa6dgpZKY\u002BNswbBlELAz0FRFumXjT7Bq\u002BXFpu31XpRFdJ5M3N73sO9rqMGxehWEI5Ci4puWTqsx\u002BK\u002BNnzAeWSlPxWEDgWGNg//PDLSc8AOMxO8cPcnGpQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-11-28T03:08:54.288Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
